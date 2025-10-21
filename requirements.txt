@@ -1,0 +1,22 @@
+# Stable Diffusion 1.5 Requirements
+# Python 3.8+
+
+# Core dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+diffusers>=0.25.0
+transformers>=4.35.0
+accelerate>=0.24.0
+
+# Image processing
+Pillow>=10.0.0
+
+# HuggingFace Hub
+huggingface-hub>=0.19.0
+
+# Optional but recommended for better performance
+xformers>=0.0.22; platform_system == "Linux"  # Memory efficiency (CUDA only)
+safetensors>=0.4.0  # Faster model loading
+
+# Utilities
+tqdm>=4.66.0
